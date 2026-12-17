@@ -1,6 +1,10 @@
 # askdb — 自然语言问数 Agent（评测驱动）
 
 [![CI](https://github.com/ibhYin/askdb/actions/workflows/ci.yml/badge.svg)](https://github.com/ibhYin/askdb/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-SSE-009688?logo=fastapi&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![BIRD 496 题 EX](https://img.shields.io/badge/BIRD%20496%E9%A2%98%20EX-65.1%25-2EA043)
 
 把中文问题变成 SQL、在真实数据库上执行、从报错里自己改过来。
 重点不是"能生成 SQL"，而是**每一点提升都有分数作证**。
